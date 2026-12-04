@@ -1,0 +1,19 @@
+docs/travel--transportation.md
+  s_066d9a1d163e99::t_4db62936ac0976 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e9cfe31e1a9f0e37d8dc26dd3b4eea3bac9ff278",
+  "prompts": {},
+  "sessions": {
+    "s_066d9a1d163e99": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "739974dc-accd-4a52-9722-fb5167ae0562",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
